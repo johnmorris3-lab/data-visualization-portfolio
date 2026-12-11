@@ -41,7 +41,7 @@ I'm a Business Analytics major at the University of Arizona Eller College of Man
 ## More Work
 
 - [Getting Started dashboard title](link): one line on what it shows.
-- [Brand Standard Application title](link): one line on what it shows.
+- [IMDb Genre Engagement: Which Genres Should Lead the Ad Pitch?](https://public.tableau.com/app/profile/john.morris5935/viz/IMDbGenreEngagementWhichGenresShouldLeadtheAdPitch/DataMoviesIMDbDashboard#1): Recommends Biography, Action, and Animation, which draw the most votes per movie (411,338 to 452,817), for Dana Ruiz's studio ad pitch, in a dashboard rebranded with IMDb's palette and checked for accessible contrast.
 - [Pt. 4 dashboard title, or hide it](link): one line on what it shows.
 - [Adobe Express work sample](adobe/morris-data-storytelling.pdf) and [pitch deck](adobe/morris-product-pitch.pdf)
 
