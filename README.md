@@ -43,7 +43,7 @@ I'm a Business Analytics major at the University of Arizona Eller College of Man
 - [Getting Started dashboard title](link): one line on what it shows.
 - [Brand Standard Application title](link): one line on what it shows.
 - [Pt. 4 dashboard title, or hide it](link): one line on what it shows.
-- [Adobe Express work sample](adobe/morris-data-storytelling.pdf) and [pitch deck](adobe/your-file-name.pdf)
+- [Adobe Express work sample](adobe/morris-data-storytelling.pdf) and [pitch deck](adobe/morris-product-pitch.pdf)
 
 ## Training and Credentials
 
