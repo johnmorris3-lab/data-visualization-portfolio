@@ -42,7 +42,7 @@ I'm a Business Analytics major at the University of Arizona Eller College of Man
 
 - [IMDb Genre Engagement: Which Genres Should Lead the Ad Pitch?](https://public.tableau.com/app/profile/john.morris5935/viz/IMDbGenreEngagementWhichGenresShouldLeadtheAdPitch/DataMoviesIMDbDashboard#1): Recommends Biography, Action, and Animation, which draw the most votes per movie (411,338 to 452,817), for Dana Ruiz's studio ad pitch, in a dashboard rebranded with IMDb's palette and checked for accessible contrast.
 - [Bear Down Bank: Wildcat Rewards Pilot Mailing](https://public.tableau.com/app/profile/john.morris5935/viz/BearDownBankWildcatRewardsPilotMailing/ExploratoryDashboard): Recommends Texas, Colorado, Nevada, Utah, and New Mexico for the pilot mailing, where 97 of 221 customers (43.89%) qualify, versus 17.43% in the rest of the country.
-- [Adobe Express: FICO Cutoff](adobe/FICO-cutoff-recommendation.pdf) and [pitch deck](adobe/morris-product-pitch.pdf)
+- [Adobe Express: FICO Cutoff](adobe/FICO-cutoff-recommendation.pdf) and [Adobe Express: Pitch Deck](adobe/morris-product-pitch.pdf)
 
 ## Training and Credentials
 
