@@ -47,7 +47,7 @@ I'm a Business Analytics major at the University of Arizona Eller College of Man
 
 ## Training and Credentials
 
-- **DataCamp Power BI courses:** statements of accomplishment in the [power-bi folder](power-bi/), plus my [Power BI story on Tableau Public](your link).
+- **DataCamp Power BI courses:** statements of accomplishment in the [power-bi folder](power-bi/), plus my [Power BI story on Tableau Public](https://public.tableau.com/app/profile/john.morris5935/viz/IntroductiontoPowerBIStatementofAccomplishment/Dashboard2).
 - **Adobe trainings and badges:** see the [adobe folder](adobe/).
 
 ## How I Use AI
