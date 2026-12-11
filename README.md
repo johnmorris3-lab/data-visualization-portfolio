@@ -4,7 +4,7 @@ Business Analytics student, University of Arizona · Aspiring business analytics
 
 I'm a Business Analytics major at the University of Arizona Eller College of Management graduating in May 2027 and a data analyst at Chick-fil-A in Des Moines. I build Tableau and Power BI dashboards that answer one specific business decision, and I work in Python, R, SQL, and Excel. I'm looking to start a career in consulting, helping companies improve their operations.
 
-[Tableau Public]([your link](https://public.tableau.com/app/profile/john.morris5935/vizzes)) · [LinkedIn](www.linkedin.com/in/john-morris-1-)
+[Tableau Public](https://public.tableau.com/app/profile/john.morris5935/vizzes) · [LinkedIn](www.linkedin.com/in/john-morris-1-)
 
 ## Featured Work
 
@@ -36,7 +36,7 @@ I'm a Business Analytics major at the University of Arizona Eller College of Man
 
 **Built with:** Tableau (step line, annotation, navigation buttons), Excel
 
-[View the interactive dashboard on Tableau Public](your Pt. 3 link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/john.morris5935/viz/BearDownBankEarlyCardReplacementRecommendation/ExploratoryDash?publish=yes)
 
 ## More Work
 
